@@ -1,0 +1,6 @@
+{
+  "name": "Bubble Shooter Pro",
+  "description": "A premium, feature-packed tactile Bubble Shooter game featuring Match-3 mechanics, physics, powerups, daily gifts, achievements, and custom themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

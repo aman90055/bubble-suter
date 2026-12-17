@@ -1,0 +1,129 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Background shadow gradient to give depth -->
+    <path android:pathData="M15,15c0,0 20,-10 39,2c15,10 38,5 38,5l8,8L100,100l-45,3L15,15z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="90.5"
+                android:endY="90.5"
+                android:startX="30.0"
+                android:startY="30.0"
+                android:type="linear">
+                <item
+                    android:color="#4D000000"
+                    android:offset="0.0" />
+                <item
+                    android:color="#00000000"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Glowing Outer Accent Ring -->
+    <path
+        android:pathData="M 22,54 a 32,32 0 1,0 64,0 a 32,32 0 1,0 -64,0"
+        android:strokeWidth="1.2"
+        android:strokeColor="#4056CCF2"/>
+
+    <!-- Left Bubble (Cyan-Blue Glossy Sphere) -->
+    <path android:pathData="M 26,58 a 14,14 0 1,0 28,0 a 14,14 0 1,0 -28,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="54.0"
+                android:endY="72.0"
+                android:startX="26.0"
+                android:startY="44.0"
+                android:type="linear">
+                <item
+                    android:color="#FF56CCF2"
+                    android:offset="0.1" />
+                <item
+                    android:color="#FF2F80ED"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Left Bubble Highlight -->
+    <path
+        android:fillColor="#90FFFFFF"
+        android:pathData="M 31,52 a 3.5,3.5 0 1,0 7,0 a 3.5,3.5 0 1,0 -7,0" />
+
+    <!-- Right Bubble (Phlox-Pink-Red Glossy Sphere) -->
+    <path android:pathData="M 54,58 a 14,14 0 1,0 28,0 a 14,14 0 1,0 -28,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="82.0"
+                android:endY="72.0"
+                android:startX="54.0"
+                android:startY="44.0"
+                android:type="linear">
+                <item
+                    android:color="#FFFF8E8E"
+                    android:offset="0.1" />
+                <item
+                    android:color="#FFEB5757"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Right Bubble Highlight -->
+    <path
+        android:fillColor="#90FFFFFF"
+        android:pathData="M 59,52 a 3.5,3.5 0 1,0 7,0 a 3.5,3.5 0 1,0 -7,0" />
+
+    <!-- Center Bubble (Neon Cyber Purple Glossy Sphere) -->
+    <path android:pathData="M 36,46 a 18,18 0 1,0 36,0 a 18,18 0 1,0 -36,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="72.0"
+                android:endY="64.0"
+                android:startX="36.0"
+                android:startY="28.0"
+                android:type="linear">
+                <item
+                    android:color="#FFBB6BD9"
+                    android:offset="0.1" />
+                <item
+                    android:color="#FF8A2BE2"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Center Bubble Highlight -->
+    <path
+        android:fillColor="#A0FFFFFF"
+        android:pathData="M 42,39 a 5,5 0 1,0 10,0 a 5,5 0 1,0 -10,0" />
+
+    <!-- Star Emblem on Central Bubble -->
+    <path
+        android:fillColor="#FFFFD700"
+        android:pathData="M 60,45 L 61,47.5 L 63.5,48 L 61.5,49 L 62,51.5 L 60,50 L 58,51.5 L 58.5,49 L 56.5,48 L 59,47.5 Z" />
+
+    <!-- Golden Launcher Arrow pointing up inside bounds -->
+    <path android:pathData="M 54,68 L 46,76 L 49,76 L 49,84 L 59,84 L 59,76 L 62,76 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="62.0"
+                android:endY="84.0"
+                android:startX="46.0"
+                android:startY="68.0"
+                android:type="linear">
+                <item
+                    android:color="#FFF2C94C"
+                    android:offset="0.0" />
+                <item
+                    android:color="#FFF2994A"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+</vector>
